@@ -5,7 +5,7 @@
 
 <!DOCTYPE html>
 
-<html lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><title>Grau Gestão | Central de Gestão Operacional - v8.64</title>
+<html lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><title>Grau Gestão | Central de Gestão Operacional - v8.80</title>
 <style>
 :root{--green:#13834f;--deep:#0b5134;--mint:#eaf6ef;--bg:#f5f7f6;--ink:#18231e;--muted:#718078;--line:#e5ebe7;--white:#fff;--amber:#b7791f;--red:#c24141;--blue:#3769a8;--shadow:0 8px 28px rgba(19,54,37,.06)}*{box-sizing:border-box}body{margin:0;background:var(--bg);font:14px/1.45 Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink)}button,input,select,textarea{font:inherit}button{cursor:pointer}.app{display:flex;min-height:100vh}.sidebar{width:248px;background:#fff;border-right:1px solid var(--line);padding:22px 15px;position:fixed;inset:0 auto 0 0;display:flex;flex-direction:column;z-index:4}.brand{display:flex;gap:11px;align-items:center;padding:2px 10px 25px}.logo{height:38px;width:38px;border-radius:12px;background:var(--green);color:white;display:grid;place-items:center;font-weight:900;font-size:17px}.brand b{font-size:16px;letter-spacing:-.4px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.2px;text-transform:uppercase}.navlabel{font-size:10px;color:#9aa69f;font-weight:800;letter-spacing:1px;padding:14px 12px 7px}.nav button{width:100%;border:0;background:transparent;text-align:left;padding:10px 12px;border-radius:9px;color:#526158;display:flex;align-items:center;gap:11px;margin:2px 0;font-weight:600}.nav button:hover,.nav button.active{background:var(--mint);color:var(--deep)}.nav .ico{width:19px;text-align:center;font-size:16px}.sidebottom{margin-top:auto;border-top:1px solid var(--line);padding:15px 9px 0;color:var(--muted);font-size:11px}.user{display:flex;align-items:center;gap:9px;margin-top:12px;color:var(--ink);font-weight:650}.avatar{width:32px;height:32px;border-radius:50%;background:#d9eee2;color:var(--deep);display:grid;place-items:center;font-weight:800}.main{margin-left:248px;width:calc(100% - 248px);min-width:0}.topbar{height:68px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px;position:sticky;top:0;z-index:3}.crumb{color:var(--muted);font-size:12px}.topright{display:flex;align-items:center;gap:15px}.pill{background:#f0f6f2;border-radius:20px;padding:7px 11px;color:var(--deep);font-size:11px;font-weight:700}.content{max-width:1400px;margin:auto;padding:28px 30px 50px}.pagehead{display:flex;justify-content:space-between;gap:15px;align-items:flex-start;margin-bottom:23px}.eyebrow{color:var(--green);font-size:10px;font-weight:850;letter-spacing:1.3px;text-transform:uppercase}.pagehead h1{font-size:25px;letter-spacing:-.8px;margin:4px 0 5px}.sub{color:var(--muted);margin:0}.btn{border:1px solid var(--line);background:white;color:#34443a;border-radius:8px;padding:9px 13px;font-weight:700;font-size:12px}.btn.primary{background:var(--green);color:white;border-color:var(--green)}.btn:hover{filter:brightness(.97)}.actions{display:flex;gap:8px;flex-wrap:wrap}.grid{display:grid;gap:14px}.stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:17px}.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:17px;box-shadow:var(--shadow);min-width:0}.statlabel{color:var(--muted);font-size:11px;font-weight:650}.statnum{font-size:27px;font-weight:800;letter-spacing:-1px;margin:7px 0 3px}.statfoot{font-size:11px;color:var(--muted)}.up{color:var(--green);font-weight:700}.down{color:var(--red);font-weight:700}.twocol{grid-template-columns:1.35fr 1fr}.sectiontitle{font-size:14px;font-weight:800;margin:0 0 14px}.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.muted{color:var(--muted)}.small{font-size:11px}.barrow{margin:13px 0}.barlabel{display:flex;justify-content:space-between;font-size:12px;margin-bottom:6px}.bar{height:7px;background:#edf1ee;border-radius:10px;overflow:hidden}.bar i{display:block;height:100%;background:var(--green);border-radius:10px}.task{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid #f0f3f1}.task:last-child{border:0}.dot{width:8px;height:8px;border-radius:50%;background:var(--green);flex:none}.task b{font-size:12px}.tag{display:inline-block;border-radius:20px;padding:4px 8px;font-size:10px;font-weight:700;background:#eef5f0;color:var(--deep);white-space:nowrap}.tag.warn{background:#fff5e5;color:#9a6413}.tag.red{background:#fff0f0;color:#b83b3b}.tag.blue{background:#eef4ff;color:#315d9a}.tag.gray{background:#f0f2f1;color:#637068}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}th{text-align:left;color:#8a978f;font-size:10px;text-transform:uppercase;letter-spacing:.7px;padding:10px 9px;border-bottom:1px solid var(--line)}td{padding:12px 9px;border-bottom:1px solid #f0f3f1;font-size:12px}tr:last-child td{border:0}.tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);margin-bottom:16px;overflow:auto}.tabs button{border:0;background:transparent;padding:10px 13px;color:var(--muted);font-weight:700;font-size:12px;border-bottom:2px solid transparent;white-space:nowrap}.tabs button.active{color:var(--green);border-color:var(--green)}.field{display:flex;flex-direction:column;gap:5px;margin:9px 0}.field label{font-size:11px;font-weight:700;color:#526158}.field input,.field select,.field textarea{border:1px solid #dfe7e1;border-radius:8px;padding:10px;background:#fff;outline:none;width:100%;font-size:12px}.field textarea{min-height:75px;resize:vertical}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.full{grid-column:1/-1}.empty{padding:28px;text-align:center;color:var(--muted);font-size:12px}.hidden{display:none!important}.notice{background:#f0f8f3;border:1px solid #d8ecdf;padding:12px;border-radius:9px;color:#315c43;font-size:11px;margin-bottom:15px}.upload{border:1px dashed #b8cbbf;border-radius:10px;padding:22px;text-align:center;background:#fbfdfb}.upload input{max-width:230px;font-size:11px}.modalbg{position:fixed;inset:0;background:#10271c66;display:none;align-items:center;justify-content:center;padding:18px;z-index:10}.modalbg.show{display:flex}.modal{background:white;border-radius:14px;width:min(560px,100%);max-height:90vh;overflow:auto;padding:22px;box-shadow:0 20px 60px #0003}.modal h2{margin:0 0 5px;font-size:18px}.close{border:0;background:#f1f4f2;border-radius:7px;padding:6px 9px}.chart{height:150px;display:flex;align-items:end;gap:12px;padding:15px 5px 0;border-bottom:1px solid var(--line)}.colbar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:end;height:100%;gap:6px}.colbar i{width:70%;background:#8ac5a1;border-radius:5px 5px 0 0;min-height:4px}.colbar span{font-size:9px;color:var(--muted)}.colbar b{font-size:9px;color:#526158}.ticket-clickable:hover td{background:#f2faf5}.mobilemenu{display:none}
 @media(max-width:900px){.sidebar{width:210px}.main{margin-left:210px;width:calc(100% - 210px)}.stats{grid-template-columns:repeat(2,1fr)}.twocol{grid-template-columns:1fr}.content{padding:22px 18px}.topbar{padding:0 18px}}@media(max-width:650px){.sidebar{display:none}.main{margin:0;width:100%}.topbar{height:58px;padding:0 15px}.content{padding:19px 13px}.pagehead{flex-direction:column}.stats{gap:9px}.card{padding:13px}.statnum{font-size:23px}.formgrid{grid-template-columns:1fr}.full{grid-column:auto}.topright .pill{display:none}}
@@ -1817,7 +1817,7 @@ function printSchedule(period){
 window.addEventListener('afterprint',()=>document.body.classList.remove('schedule-printing'));
 // Intercepta o salvamento do modal para persistir os novos cadastros e alterações.
 const saveFormBeforeV6=window.saveForm;
-window.saveForm=function(e){if(mode==='roomV6'){e.preventDefault();let fd=new FormData(e.target),d=Object.fromEntries(fd.entries()),selectedDays=fd.getAll('days'),sourceIds=[];try{sourceIds=JSON.parse(d.sourceIds||'[]')}catch(err){}if(!selectedDays.length){alert('Selecione pelo menos um dia da semana.');return}if(selectedDays.length>3){alert('Selecione no máximo três dias da semana.');return}let a=getRooms().filter(x=>!sourceIds.includes(x.id)),room=canonicalRoomName(d.room),conflicts=selectedDays.filter(day=>a.some(x=>x.shift===d.shift&&x.room===room&&x.day===day));if(conflicts.length){alert('Este ambiente já tem turma alocada no(s) dia(s): '+conflicts.join(', ')+'. Escolha outro dia ou outro ambiente.');return}let groupId='RG'+Date.now();selectedDays.forEach((day,index)=>a.push({id:'R'+Date.now()+'-'+index,groupId,shift:d.shift,room,capacity:d.capacity||'',day,klass:d.klass,note:d.note||''}));saveRooms(a);closeModal();renderRooms();return}
+window.saveForm=function(e){if(mode==='roomV6'){e.preventDefault();if(!window.roomCanManage()){alert('Seu perfil tem acesso somente para consulta das salas.');return;}let fd=new FormData(e.target),d=Object.fromEntries(fd.entries()),selectedDays=fd.getAll('days'),sourceIds=[];try{sourceIds=JSON.parse(d.sourceIds||'[]')}catch(err){}if(!selectedDays.length){alert('Selecione pelo menos um dia da semana.');return}if(selectedDays.length>3){alert('Selecione no máximo três dias da semana.');return}let a=getRooms().filter(x=>!sourceIds.includes(x.id)),room=canonicalRoomName(d.room),conflicts=selectedDays.filter(day=>a.some(x=>x.shift===d.shift&&x.room===room&&x.day===day));if(conflicts.length){alert('Este ambiente já tem turma alocada no(s) dia(s): '+conflicts.join(', ')+'. Escolha outro dia ou outro ambiente.');return}let groupId='RG'+Date.now();selectedDays.forEach((day,index)=>a.push({id:'R'+Date.now()+'-'+index,groupId,shift:d.shift,room,capacity:d.capacity||'',day,klass:d.klass,note:d.note||''}));saveRooms(a);closeModal();renderRooms();return}
 if(mode==='salesV6'){e.preventDefault();let d=Object.fromEntries(new FormData(e.target));saveSalesEdit(d);closeModal();renderSalesClasses();return}
 if(mode==='scheduleV6'||mode==='scheduleChangeV6'){e.preventDefault();let d=Object.fromEntries(new FormData(e.target)),a=scheduleSeed();if(mode==='scheduleChangeV6'){a.push({...d,id:'SC'+Date.now(),kind:'Troca',note:(d.note||'')+' | Troca com '+d.other});}else if(d.id){let i=a.findIndex(x=>x.id===d.id);if(i>=0)a[i]={...a[i],...d}}else a.push({...d,id:'S'+Date.now()});saveSchedule(a);closeModal();renderSchedule();return}
 return saveFormBeforeV6(e)};
@@ -1977,7 +1977,14 @@ function toggleScheduleReference(){let box=$('#scheduleReference');box.classList
   const decodeIds=value=>{try{const parsed=JSON.parse(decodeURIComponent(value));return Array.isArray(parsed)?parsed:[]}catch(e){return []}};
   const encIds=ids=>encodeURIComponent(JSON.stringify(ids));
 
+  window.roomCanManage=function(){
+    const u=window.authUser||window.currentUser||window.demoAccess||{};
+    const roleKey=String(u.roleKey||'');
+    const role=String(u.role||u.profile||'');
+    return roleKey==='direction'||roleKey==='pedagogical_coordinator'||role==='Direção'||role==='Coordenação Pedagógica';
+  };
   window.renderRooms=function(){
+    const canManage=window.roomCanManage();
     const all=getRooms();
     const classes=[...new Set(all.map(x=>x.klass).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'pt-BR'));
     const occupied=new Set(all.map(x=>x.room));
@@ -1996,9 +2003,12 @@ function toggleScheduleReference(){let box=$('#scheduleReference');box.classList
           const entries=all.filter(x=>x.shift===shift.key&&canonicalRoomName(x.room)===roomName&&x.day===day);
           const cards=entries.map(entry=>{
             const ids=groupIdsFor(entry,all),encoded=encIds(ids),bg=colorForClass(entry.klass);
-            return `<div class="room-v77-allocation" style="background:${bg}"><div class="room-v77-allocation-head"><button type="button" class="room-v77-allocation-name" title="Editar turma e seus dias" onclick="roomEditGroup('${encoded}')">${esc(entry.klass)}</button><details class="room-v77-actions-menu"><summary aria-label="Abrir ações da turma" title="Mais ações"></summary><div class="room-v77-actions-list"><button type="button" onclick="this.closest('details').open=false;roomTransferGroup('${encoded}')">⇄ Trocar sala</button><button type="button" onclick="this.closest('details').open=false;roomDeleteGroup('${encoded}')">Excluir alocação</button></div></details></div></div>`;
+            const nameControl=canManage?`<button type="button" class="room-v77-allocation-name" title="Editar turma e seus dias" onclick="roomEditGroup('${encoded}')">${esc(entry.klass)}</button>`:`<span class="room-v77-allocation-name" aria-label="Turma ${esc(entry.klass)}">${esc(entry.klass)}</span>`;
+            const actions=canManage?`<details class="room-v77-actions-menu"><summary aria-label="Abrir ações da turma" title="Mais ações"></summary><div class="room-v77-actions-list"><button type="button" onclick="this.closest('details').open=false;roomTransferGroup('${encoded}')">⇄ Trocar sala</button><button type="button" onclick="this.closest('details').open=false;roomDeleteGroup('${encoded}')">Excluir alocação</button></div></details>`:'';
+            return `<div class="room-v77-allocation" style="background:${bg}"><div class="room-v77-allocation-head">${nameControl}${actions}</div></div>`;
           }).join('');
-          html+=`<td class="room-weekday-cell"><div class="room-v76-cell-content">${cards||'<span class="room-v76-empty">Livre</span>'}<button type="button" class="room-v76-add" title="Alocar turma nesta sala, turno e dia" onclick="roomAdd('${encodeURIComponent(shift.key)}','${encodeURIComponent(roomName)}','${encodeURIComponent(day)}')">＋ Alocar</button></div></td>`;
+          const addControl=canManage?`<button type="button" class="room-v76-add" title="Alocar turma nesta sala, turno e dia" onclick="roomAdd('${encodeURIComponent(shift.key)}','${encodeURIComponent(roomName)}','${encodeURIComponent(day)}')">＋ Alocar</button>`:'';
+          html+=`<td class="room-weekday-cell"><div class="room-v76-cell-content">${cards||'<span class="room-v76-empty">Livre</span>'}${addControl}</div></td>`;
         }));
         html+='</tr>';
       });
@@ -2011,6 +2021,7 @@ function toggleScheduleReference(){let box=$('#scheduleReference');box.classList
   };
 
   window.roomForm=function(record={}){
+    if(!window.roomCanManage()){alert('Apenas a Direção e a Coordenação Pedagógica podem criar ou alterar alocações de salas.');return;}
     const selected=Array.isArray(record.days)?record.days:(record.day?[record.day]:[]);
     const sourceIds=Array.isArray(record.sourceIds)?record.sourceIds:(record.id?[record.id]:[]);
     let options=ROOM_STRUCTURE.map(group=>`<optgroup label="${esc(group.floor)}">${group.rooms.map(room=>`<option value="${esc(room.name)}" ${canonicalRoomName(record.room)===room.name?'selected':''}>${esc(room.name)}</option>`).join('')}</optgroup>`).join('');
@@ -2023,11 +2034,13 @@ function toggleScheduleReference(){let box=$('#scheduleReference');box.classList
   };
 
   window.roomAdd=function(shift,room,day){
+    if(!window.roomCanManage()){alert('Apenas a Direção e a Coordenação Pedagógica podem criar ou alterar alocações de salas.');return;}
     const selectedDay=day?decodeURIComponent(day):'';
     roomForm({shift:shift?decodeURIComponent(shift):'MANHÃ',room:room?decodeURIComponent(room):'',days:selectedDay?[selectedDay]:[]});
   };
 
   window.roomEditGroup=function(encoded){
+    if(!window.roomCanManage()){alert('Apenas a Direção e a Coordenação Pedagógica podem criar ou alterar alocações de salas.');return;}
     const ids=decodeIds(encoded),all=getRooms(),matches=all.filter(x=>ids.includes(x.id));
     if(!matches.length)return;
     const first=matches[0];
@@ -2035,6 +2048,7 @@ function toggleScheduleReference(){let box=$('#scheduleReference');box.classList
   };
 
   window.roomTransferGroup=function(encoded){
+    if(!window.roomCanManage()){alert('Apenas a Direção e a Coordenação Pedagógica podem criar ou alterar alocações de salas.');return;}
     const ids=decodeIds(encoded),all=getRooms(),matches=all.filter(x=>ids.includes(x.id));
     if(!matches.length){alert('Não encontrei a alocação que você deseja transferir.');return;}
     const first=matches[0];
@@ -2046,6 +2060,7 @@ function toggleScheduleReference(){let box=$('#scheduleReference');box.classList
   };
 
   window.roomDeleteGroup=function(encoded){
+    if(!window.roomCanManage()){alert('Apenas a Direção e a Coordenação Pedagógica podem criar ou alterar alocações de salas.');return;}
     const ids=decodeIds(encoded),all=getRooms(),matches=all.filter(x=>ids.includes(x.id));
     if(!matches.length)return;
     const first=matches[0],dayNames=[...new Set(matches.map(x=>x.day))].sort((a,b)=>days.indexOf(a)-days.indexOf(b));
@@ -2061,6 +2076,7 @@ function toggleScheduleReference(){let box=$('#scheduleReference');box.classList
   window.saveForm=function(event){
     if(mode==='roomTransferV75'){
       event.preventDefault();
+      if(!window.roomCanManage()){alert('Seu perfil tem acesso somente para consulta das salas.');return;}
       const data=Object.fromEntries(new FormData(event.target));
       const ids=(()=>{try{return JSON.parse(data.sourceIds||'[]')}catch(e){return []}})();
       const all=getRooms(),source=all.filter(x=>ids.includes(x.id));
@@ -2083,6 +2099,7 @@ function toggleScheduleReference(){let box=$('#scheduleReference');box.classList
 
   // Mantém compatibilidade com os cartões antigos que ainda chamem roomEditClass.
   window.roomEditClass=function(shift,room,klass){
+    if(!window.roomCanManage()){alert('Apenas a Direção e a Coordenação Pedagógica podem criar ou alterar alocações de salas.');return;}
     const all=getRooms(),matches=all.filter(x=>x.shift===decodeURIComponent(shift)&&canonicalRoomName(x.room)===canonicalRoomName(decodeURIComponent(room))&&x.klass===decodeURIComponent(klass));
     if(matches.length)window.roomEditGroup(encIds(groupIdsFor(matches[0],all)));
   };
@@ -6416,7 +6433,7 @@ if(document.getElementById('salesClassTables'))renderSalesClasses();
 @media(max-width:850px){.room-class-search{grid-template-columns:1fr}.room-class-search-results{grid-column:1}}
 @media(max-width:520px){.room-class-search{padding:11px;gap:9px}.room-class-search-controls{display:grid;grid-template-columns:minmax(0,1fr) auto}.room-class-search-controls input{grid-column:1/-1;width:100%}.room-class-search-button{grid-column:1}.room-class-search-clear{grid-column:2;grid-row:2}.room-search-results-grid{grid-template-columns:1fr}}
 </style>
-</body><!-- Grau Gestão v8.73: formulário compacto e textos quebrados em estágios e ações de saúde -->
+</body><!-- Grau Gestão v8.80: permissões de salas, atualização em tempo real e preservação de tela. Anterior: v8.73: formulário compacto e textos quebrados em estágios e ações de saúde -->
 
 <style id="grau-gestao-v873-internship-layout">
 /* Cadastro de estágio e ação de saúde: campos compactos e texto quebrado. */
@@ -6600,6 +6617,8 @@ if(document.getElementById('salesClassTables'))renderSalesClasses();
    p.permissionOverrides=overrides;
  }
  function installIdentity(p){
+   const sameSessionUser=!!(profile&&profile.authUserId===p.authUserId);
+   const visiblePage=[...document.querySelectorAll('.page')].find(el=>!el.classList.contains('hidden'))?.id.replace(/^page-/,'')||null;
    profile=p;
    window.authUser=p;window.currentUser=p;
    // Compatibility alias for legacy UI code. It can only ever expose the verified session profile.
@@ -6613,7 +6632,8 @@ if(document.getElementById('salesClassTables'))renderSalesClasses();
    if(typeof window.applyAccessRules==='function')window.applyAccessRules();
    const firstPage=modules.find(k=>p.permissionOverrides[k]==='allow' && document.getElementById('page-'+k));
    const desired=p.roleKey==='direction'?'dashboard':(firstPage||'tasks');
-   if(typeof window.go==='function')window.go(desired);
+   const pageToKeep=sameSessionUser&&visiblePage&&document.getElementById('page-'+visiblePage)&&!document.getElementById('page-'+visiblePage).classList.contains('hidden')?visiblePage:null;
+   if(typeof window.go==='function')window.go(pageToKeep||desired);
  }
  async function initializeSession(session){
    if(!session?.user){profile=null;window.authUser=null;window.currentUser=null;document.body.classList.remove('gg-authenticated');if(screen)screen.style.display='flex';return;}
@@ -6648,7 +6668,7 @@ if(document.getElementById('salesClassTables'))renderSalesClasses();
  });}
  client.auth.onAuthStateChange((event,session)=>{
    if(event==='SIGNED_OUT'){profile=null;window.authUser=null;window.currentUser=null;document.body.classList.remove('gg-authenticated');if(screen)screen.style.display='flex';const status=document.getElementById('ggAuthStatus');if(status)status.textContent='● Acesso protegido';}
-   else if(session && ['INITIAL_SESSION','SIGNED_IN','TOKEN_REFRESHED','USER_UPDATED'].includes(event)){
+   else if(session && ['INITIAL_SESSION','SIGNED_IN','USER_UPDATED'].includes(event)){
      const recoveryInProgress=location.hash.includes('type=recovery');
      if(!recoveryInProgress)setTimeout(()=>initializeSession(session),0);
    }
@@ -6710,7 +6730,7 @@ if(document.getElementById('salesClassTables'))renderSalesClasses();
   for(const [rk,b] of Object.entries(base)){if(!rk.startsWith(key+'::')||current.has(rk))continue;const remote=(await client.from('operational_records').select('id,module_key,row_version,archived_at').eq('id',b.id).maybeSingle());if(remote.error)throw remote.error;if(!remote.data||remote.data.archived_at)continue;if(!(await permission(remote.data.module_key,'delete')))continue;queueOp({kind:'archive',record_key:rk,id:b.id,base_version:remote.data.row_version});}
   await flushQueue();}
  function scheduleSave(key){if(!ready||hydrating||!KEY_MODULE[key])return;clearTimeout(saveTimer);saveTimer=setTimeout(()=>{chain=chain.then(()=>syncKey(key)).catch(e=>{say('Gravação não confirmada. A operação foi mantida localmente/na fila: '+(e.message||e),true);});},500);}
- function applyRemoteRow(row){const p=row.payload||{},key=p.storage_key,item=p.item;if(!KEY_MODULE[key]||!item||!item._cloud_id)return;const raw=parse(localStorage.getItem(key),null);let items=normalizeItems(key);const idx=items.findIndex(x=>String(x.item._cloud_id)===String(item._cloud_id));if(row.archived_at){if(idx>=0)items.splice(idx,1);}else if(idx>=0)items[idx]={item,sector:row.sector_key,index:idx};else items.push({item,sector:row.sector_key,index:items.length});writeNormalized(key,items);const b=readBase();if(row.archived_at)delete b[row.record_key];else b[row.record_key]={id:row.id,row_version:row.row_version,updated_at:row.updated_at};writeBase(b);}
+ function applyRemoteRow(row){const p=row.payload||{},key=p.storage_key,item=p.item;if(!KEY_MODULE[key]||!item||!item._cloud_id)return;const raw=parse(localStorage.getItem(key),null);let items=normalizeItems(key);const idx=items.findIndex(x=>String(x.item._cloud_id)===String(item._cloud_id));if(row.archived_at){if(idx>=0)items.splice(idx,1);}else if(idx>=0)items[idx]={item,sector:row.sector_key,index:idx};else items.push({item,sector:row.sector_key,index:items.length});writeNormalized(key,items);const b=readBase();if(row.archived_at)delete b[row.record_key];else b[row.record_key]={id:row.id,row_version:row.row_version,updated_at:row.updated_at};writeBase(b);if(key==='grauRoomsV6'&&typeof window.renderRooms==='function')window.renderRooms();}
  async function hydrate(){const rows=await fetchRemote();const base=readBase();for(const row of rows){if(!KEY_MODULE[row.payload?.storage_key])continue;const old=base[row.record_key];if(old&&row.row_version<old.row_version)continue;applyRemoteRow(row);}return rows.length;}
  async function startRealtime(){if(channel)await client.removeChannel(channel);channel=client.channel('operational-records-'+(await session()).user.id).on('postgres_changes',{event:'*',schema:'public',table:'operational_records'},payload=>{const row=payload.new&&Object.keys(payload.new).length?payload.new:payload.old;if(!row?.id)return;if(payload.eventType==='DELETE')return;applyRemoteRow(row);}).subscribe((state)=>{if(state==='SUBSCRIBED')say('Conexão em tempo real ativa.');if(state==='CHANNEL_ERROR'||state==='TIMED_OUT')say('Tempo real desconectado; alterações serão enfileiradas até reconectar.',true);});}
  async function openPanel(){try{const s=await session();const {data:emp,error}=await client.from('employees').select('id,status,role_key,sector').eq('auth_user_id',s.user.id).maybeSingle();if(error||!emp||emp.status!=='active'||!document.body.classList.contains('gg-authenticated'))return;activeEmployee=emp;panel.style.display='block';const rows=await hydrate();intro.textContent='Perfil: '+emp.role_key+' · Setor: '+(emp.sector||'não informado')+'. Registros visíveis no servidor: '+rows+'.';await startRealtime();ready=true;await flushQueue();installStorageHooks();}catch(e){panel.style.display='block';intro.textContent='Não foi possível consultar a base central.';say(e.message||String(e),true);}}
